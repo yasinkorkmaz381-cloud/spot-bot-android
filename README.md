@@ -7,15 +7,6 @@ işlem botu. Android uygulaması (Türkçe kumanda paneli) + platformdan bağım
 > Ön kayıtlı backtest sonucu **Başarısız**: üç dönemde de net zarar, maliyetsiz de avantaj yok. Gerçek parayla
 > kullanım için dayanak yoktur. Rapor: [`docs/KR-RAPOR.md`](docs/KR-RAPOR.md).
 
-## Blender ile 3D görseller (29 Kasım 2026)
-
-- **Uygulama ikonu:** Ön yüz Blender'da render edilir (5 yoğunluk + 512px Play Store ikonu). Tek renkli ikon vektör kalır.
-- **Ana ekran:** Üstte 3D coin ve mum çubukları görseli (şeffaf; açık ve koyu temada).
-- **Rapor:** KR backtest'in üç döneminin günlük kümülatif net K/Z'si 3D grafik olarak:
-  [`docs/research/kr/kr-3d-kumulatif.png`](docs/research/kr/kr-3d-kumulatif.png).
-- Hepsi koddan üretilir: `pip install bpy==5.3.0 && python3 tools/blender/render_all.py`. Ayrıntılar:
-  [`tools/blender/README.md`](tools/blender/README.md).
-
 ## V4.2: 3 dakikalık tarama, ayrı koruma döngüsü, 2. tur araştırma (14 Kasım 2026)
 
 - **Tarama:** CMC ilk 300 → MEXC evreni 3 dakikada bir, UTC saatine hizalı taranır. Önceki tarama bitmeden yenisi

@@ -279,7 +279,6 @@ Aynı sınıflar kullanılıyor: `SetupTracker`, `KrFilters`, `KrPricing`, `KrSi
 | [research/kr/kr-sonuc.txt](research/kr/kr-sonuc.txt) | Üç dönem, ×2 maliyet, huni, sınıf |
 | [research/kr/kr-arastirma.txt](research/kr/kr-arastirma.txt) | Araştırma dönemi ve duyarlılık |
 | [research/kr/kr-yardimci.txt](research/kr/kr-yardimci.txt) | Binance yardımcı testi |
-| [research/kr/kr-3d-kumulatif.png](research/kr/kr-3d-kumulatif.png) | Üç dönemin günlük kümülatif net K/Z'si, 3D (Blender, `tools/blender/backtest3d.py`) |
 | `research/kr/kr-*-islemler.csv`, `*-islemler-x2.csv` | Bütün işlemler (her dönem, normal ve ×2) |
 | `research/kr/kr-*-gunluk.csv` | Günlük işlem sayısı ve net |
 | [research/kr/kr-evren.txt](research/kr/kr-evren.txt), [kr-evren-canli.txt](research/kr/kr-evren-canli.txt) | Evren eşleşmesi, MEXC'de olmayanlar |
