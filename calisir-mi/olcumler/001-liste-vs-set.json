@@ -1,0 +1,43 @@
+{
+  "soru": "1 milyon elemanlı bir koleksiyonda bir sayıyı aramak liste ile mi set ile mi daha hızlı?",
+  "N": 1000000,
+  "ortam": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+    "cpu": "x86_64",
+    "cekirdek": 4
+  },
+  "liste_yok": {
+    "min_s": 0.008746531500000288,
+    "median_s": 0.009177760150001291,
+    "number": 20,
+    "repeat": 7
+  },
+  "liste_orta": {
+    "min_s": 0.002088495774999899,
+    "median_s": 0.002594450850000385,
+    "number": 40,
+    "repeat": 7
+  },
+  "set_yok": {
+    "min_s": 1.811987799999315e-08,
+    "median_s": 1.8940451999981178e-08,
+    "number": 1000000,
+    "repeat": 7
+  },
+  "set_orta": {
+    "min_s": 1.9645847000049343e-08,
+    "median_s": 2.129749499999889e-08,
+    "number": 1000000,
+    "repeat": 7
+  },
+  "set_kurma_s": {
+    "min_s": 0.03283000066666849,
+    "median_s": 0.036353915666666126,
+    "number": 3,
+    "repeat": 5
+  },
+  "oran_yok": 484558.66575995187,
+  "bin_arama_liste_s": 9.17776015000129,
+  "bin_arama_set_s": 0.03637285611866611
+}

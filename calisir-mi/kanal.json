@@ -1,0 +1,29 @@
+{
+ "ad": "Çalışır mı?",
+ "dil": "tr",
+ "saat_dilimi": "Europe/Istanbul",
+ "kanal_id": "",
+ "not_kanal": "Kanal henüz açılmadı. Açılınca 'python3 araclar/youtube.py kanal' çıktısındaki kimlik buraya yazılır ve her yüklemede doğrulanır.",
+ "ses": {
+  "saglayici": "ElevenLabs (bağlı MCP: creative_generate_speech)",
+  "model_id": "eleven_v4",
+  "voice_id": "mCTNxePO8hqCg6KFnASN",
+  "ses_adi": "Onur AGCNL",
+  "cikti": "mp3_44100_128",
+  "uslup": "Duygu etiketleri [curious] / [serious] / [warm]; sayılar yazıyla; generations_count 1",
+  "kaynak": "Son başarılı üretim: ElevenLabs flow Wn3SxIxByaOwKeywWhfl, node OGbSEuFg9iOS9hdoSVf7 (Shorts - Apartmanlaşma, 2026-11-08)",
+  "normalizasyon": "araclar/ses_normalize.py ile -14 LUFS hedefi, TP -1.5"
+ },
+ "video": {"short": [1080, 1920], "long": [1920, 1080], "fps": 30, "motor": "Remotion 4.0.544 (video/)"},
+ "yayin": {
+  "gunluk_hedef": {"short": 2, "long": 2},
+  "saatler_tr": {"short": ["12:30", "19:30"], "long": ["17:00", "21:00"]},
+  "kural": "Yayın sayısını kalite kontrolünden geçen içerik belirler; hedefi doldurmak için kontrolsüz video yayınlanmaz."
+ },
+ "yetki": {
+  "pilot_tamam": false,
+  "otomatik_herkese_acik": true,
+  "api_denetimi": "bekliyor — onaylanmamış API projesinden yüklenen videolar gizli kalabilir",
+  "ek_odeme": false
+ }
+}

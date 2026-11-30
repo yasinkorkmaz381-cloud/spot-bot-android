@@ -1,0 +1,13 @@
+[curious] Bir milyon sayının içinde tek bir sayıyı aramak ne kadar sürer? Liste mi daha hızlı, küme mi?
+
+Bunu bu bilgisayarda ölçtük. Python, bir milyon tam sayı ve aranan sayı listede yok. Yani en kötü durum.
+
+Liste sayıları tek tek kontrol ediyor. Sonuç: yaklaşık dokuz milisaniye.
+
+Küme, yani set, sayının yerini doğrudan hesaplıyor. Sonuç: yaklaşık yirmi nanosaniye. Listeden neredeyse beş yüz bin kat hızlı.
+
+[serious] Ama bir bedeli var. Kümeyi kurmak otuz altı milisaniye sürdü ve küme, listenin dört katı yer kapladı.
+
+Yani tek bir arama yapacaksan liste daha hızlı. Dört aramadan sonra küme öne geçiyor. Bin aramada fark: dokuz saniyeye karşı saniyenin yüzde dördü.
+
+[warm] Peki çalışır mı? Çok arama yapıyorsan, kesinlikle. Sıradaki testi yorumlara yaz.
