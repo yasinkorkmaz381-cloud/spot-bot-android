@@ -1,0 +1,5 @@
+[
+  {"tarih": "2026-11-30", "konu": "001-liste-vs-set", "asama": "seslendirme", "arac": "ElevenLabs creative_generate_speech",
+   "model": "eleven_v4", "voice_id": "mCTNxePO8hqCg6KFnASN", "flow_id": "TxdYO6XGMWp4XKp3vWom", "node_id": "lAOjyBOl3DWgdJQZhRXe",
+   "session_id": "yGbVQin7G3c7n8gblueZ", "kredi": 763, "durum": "tamamlandi", "generation_id": "NVbbRQaSkeDGPyjMMaJC", "sure_s": 47.04, "ses_adi": "Onur AGCNL", "dosya": "video/public/001/voice.mp3"}
+]

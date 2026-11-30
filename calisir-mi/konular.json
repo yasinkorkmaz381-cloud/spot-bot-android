@@ -1,0 +1,22 @@
+{
+ "aciklama": "Konu kaydı. Her konu: soru, yöntem, sonuç, sınırlar. tür: olcum | kaynak | simulasyon. Fiziksel test gerektiren konu seçilmez.",
+ "arsiv_kontrolu": {"tarih": "2026-11-30", "sonuc": "Kanal henüz açılmadı; arşiv boş. Kanal açılınca youtube.py ile yüklenen başlıklar çekilip tekrar kontrolü yapılacak."},
+ "konular": [
+  {"id": "001-liste-vs-set", "tur": "olcum", "durum": "uretildi-short",
+   "soru": "1 milyon elemanda bir sayıyı aramak liste ile mi küme (set) ile mi daha hızlı?",
+   "yontem": "CPython 3.13, list(range(1e6)) ve set; aranan -1 (yok, en kötü durum). timeit, 7 tekrar, medyan. Kurulum süresi ve kap boyutu ayrıca ölçüldü. Betik: olcumler/liste_vs_set.py",
+   "sonuc": "Liste 9,2 ms; küme 19 ns (~485.000×). Küme kurulumu 36 ms, kap 4,2×. Başa baş ~4 arama; 1000 aramada 9,2 s vs 0,036 s.",
+   "sinirlar": "Tek makine (4 çekirdek bulut VM), tam sayılar, tek iş parçacığı. sys.getsizeof sayı nesnelerini saymaz.",
+   "formatlar": {"short": "icerik/001-liste-vs-set", "long": "bekliyor"}},
+  {"id": "002-sikistirma", "tur": "olcum", "durum": "secildi",
+   "soru": "Aynı dosyayı gzip, xz ve zstd ile sıkıştırınca hangisi en küçük, hangisi en hızlı?",
+   "yontem": "Sabit ve herkese açık bir metin korpusu + bir CSV + bir JPEG; her araç varsayılan ve en yüksek seviyede. Boyut oranı, sıkıştırma ve açma süresi (7 tekrar medyan).",
+   "sonuc": null,
+   "sinirlar": "Sonuç veri türüne çok bağlı (zaten sıkıştırılmış JPEG kazanç vermez); tek makine; araç sürümleri kaydedilir."},
+  {"id": "003-jpeg-kalite", "tur": "olcum", "durum": "secildi",
+   "soru": "JPEG kalitesini 95'ten 75'e düşürmek dosyayı ne kadar küçültür, görüntü ne kadar bozulur?",
+   "yontem": "Lisansı açık 3 fotoğraf; kalite 100/95/85/75/50 ile yeniden kodlama. Dosya boyutu ve SSIM/PSNR (ffmpeg). Yakın plan karşılaştırma kareleri.",
+   "sonuc": null,
+   "sinirlar": "SSIM algıyı tam yansıtmaz; ekran ve izleme mesafesine bağlı. Kodlayıcı (libjpeg sürümü) kaydedilir."}
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "dosya": "video/out/001-liste-vs-set-short.mp4",
+ "olcu": [
+  1080,
+  1920
+ ],
+ "fps": 30.0,
+ "sure_s": 47.7,
+ "ses_izi": 1,
+ "lufs": -24.2,
+ "true_peak_dbtp": -7.4,
+ "uzun_sessizlik": [],
+ "altyazi_eslesen_kelime": "98/114",
+ "altyazi_kayma_medyan_ms": 0.0,
+ "altyazi_kayma_max_ms": 140.0,
+ "altyazi_son_kelime_s": 46.76,
+ "kontroller": {
+  "olcu": true,
+  "fps_30": true,
+  "ses_var": true,
+  "sure": true,
+  "lufs_-16_-12": false,
+  "peak_<=-1": true,
+  "sessizlik_yok": true,
+  "altyazi_senkron_<=150ms": true,
+  "altyazi_kapsama_>=%80": true,
+  "altyazi_videodan_once_biter": true
+ },
+ "SONUC": "FAIL"
+}

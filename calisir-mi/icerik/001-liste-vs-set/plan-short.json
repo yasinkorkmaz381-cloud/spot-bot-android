@@ -1,0 +1,184 @@
+{
+ "format": "short",
+ "audio": "001/voice-norm.m4a",
+ "badge": "ÖLÇÜM",
+ "title": "1 milyon sayıda arama: liste mi, set mi? (Ölçtük)",
+ "scenes": [
+  {
+   "id": "kanca",
+   "type": "hook",
+   "anchor": "^",
+   "props": {
+    "question": "1.000.000 sayının içinde tek bir sayıyı aramak ne kadar sürer?",
+    "sub": "Liste mi, küme (set) mi?"
+   }
+  },
+  {
+   "id": "yontem",
+   "type": "method",
+   "anchor": "Bunu bu bilgisayarda",
+   "props": {
+    "title": "Test",
+    "items": [
+     "Python 3.13",
+     "1.000.000 tam sayı",
+     "Aranan sayı yok → en kötü durum",
+     "7 tekrar, medyan süre"
+    ]
+   }
+  },
+  {
+   "id": "kod-liste",
+   "type": "closeup",
+   "anchor": "Liste sayıları tek",
+   "props": {
+    "lines": [
+     "L = list(range(1_000_000))",
+     "S = set(L)",
+     "",
+     "-1 in L   # tek tek tarar",
+     "-1 in S   # yeri hesaplar"
+    ],
+    "highlight": [
+     3
+    ],
+    "caption": "Liste: 1.000.000 kontrol"
+   }
+  },
+  {
+   "id": "olcum-1",
+   "type": "comparison",
+   "anchor": "Sonuç: yaklaşık dokuz",
+   "props": {
+    "left": {
+     "label": "Liste",
+     "value": "9,2 ms",
+     "note": "aranan sayı yok",
+     "color": "#FF6B4A"
+    },
+    "right": {
+     "label": "Küme (set)",
+     "value": "19 ns",
+     "note": "",
+     "color": "#3DDC97"
+    },
+    "revealRightAt": 999
+   }
+  },
+  {
+   "id": "kod-kume",
+   "type": "closeup",
+   "anchor": "Küme yani set",
+   "props": {
+    "lines": [
+     "L = list(range(1_000_000))",
+     "S = set(L)",
+     "",
+     "-1 in L   # tek tek tarar",
+     "-1 in S   # yeri hesaplar"
+    ],
+    "highlight": [
+     4
+    ],
+    "caption": "Küme: hash ile doğrudan konum"
+   }
+  },
+  {
+   "id": "olcum-2",
+   "type": "comparison",
+   "anchor": "Sonuç: yaklaşık yirmi",
+   "reveal_anchor": "yirmi nanosaniye",
+   "props": {
+    "left": {
+     "label": "Liste",
+     "value": "9,2 ms",
+     "note": "aranan sayı yok",
+     "color": "#FF6B4A"
+    },
+    "right": {
+     "label": "Küme (set)",
+     "value": "19 ns",
+     "note": "≈ 485.000 kat hızlı",
+     "color": "#3DDC97"
+    }
+   }
+  },
+  {
+   "id": "bedel",
+   "type": "chart",
+   "anchor": "Ama bir bedeli",
+   "props": {
+    "title": "Bedeli: kurmak 36 ms, 4× bellek",
+    "bars": [
+     {
+      "label": "Liste kabı",
+      "value": 8.0,
+      "display": "8 MB",
+      "color": "#FF6B4A"
+     },
+     {
+      "label": "Küme kabı",
+      "value": 33.6,
+      "display": "33,6 MB",
+      "color": "#3DDC97"
+     }
+    ],
+    "footnote": "Kap boyutu (sys.getsizeof); sayı nesneleri hariç"
+   }
+  },
+  {
+   "id": "basabas",
+   "type": "chart",
+   "anchor": "Yani tek bir arama",
+   "props": {
+    "title": "Toplam süre (küme kurulumu dahil)",
+    "log": true,
+    "bars": [
+     {
+      "label": "1 arama · liste",
+      "value": 0.0092,
+      "display": "9,2 ms",
+      "color": "#FF6B4A"
+     },
+     {
+      "label": "1 arama · küme",
+      "value": 0.0364,
+      "display": "36 ms",
+      "color": "#3DDC97"
+     },
+     {
+      "label": "1000 arama · liste",
+      "value": 9.18,
+      "display": "9,2 s",
+      "color": "#FF6B4A"
+     },
+     {
+      "label": "1000 arama · küme",
+      "value": 0.0364,
+      "display": "0,036 s",
+      "color": "#3DDC97"
+     }
+    ],
+    "footnote": "Logaritmik ölçek · başa baş ≈ 4 arama"
+   }
+  },
+  {
+   "id": "sonuc",
+   "type": "result",
+   "anchor": "Peki çalışır mı",
+   "props": {
+    "verdict": "Çok arama yapıyorsan: EVET",
+    "conditions": [
+     "Tek arama → liste daha hızlı",
+     "4+ arama → küme öne geçer"
+    ],
+    "limits": [
+     "Python 3.13",
+     "tam sayılar",
+     "bu bilgisayar",
+     "küme 4× bellek"
+    ]
+   }
+  }
+ ]
+}

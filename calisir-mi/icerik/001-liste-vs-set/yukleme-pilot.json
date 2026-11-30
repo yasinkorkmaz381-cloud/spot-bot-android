@@ -1,0 +1,15 @@
+{
+ "dosya": "../../video/out/001-liste-vs-set-short.mp4",
+ "baslik": "1 milyon sayıda arama: liste mi, set mi? Ölçtük #shorts",
+ "aciklama": "Python'da 1.000.000 tam sayı içinde, listede olmayan bir sayıyı aradık.\n\nÖlçüm (bu bilgisayar, Python 3.13, 7 tekrar, medyan):\n• Liste: 9,2 ms\n• Küme (set): 19 ns\n• Kümeyi kurmak: 36 ms, kap boyutu 4 kat (8 MB → 33,6 MB)\n\nSonuç: Tek aramada liste daha hızlı; yaklaşık 4 aramadan sonra küme öne geçer. 1000 aramada 9,2 s'ye karşı 0,036 s.\n\nSınırlar: Tek makine, CPython 3.13, tam sayılar. Farklı veri türü ve donanımda süreler değişir; oran büyük ölçüde korunur.\n\nSeslendirme yapay zekâ ile üretilmiştir.",
+ "etiketler": [
+  "python",
+  "set",
+  "liste",
+  "performans",
+  "programlama",
+  "çalışır mı"
+ ],
+ "gizlilik": "unlisted",
+ "kategori": "28"
+}

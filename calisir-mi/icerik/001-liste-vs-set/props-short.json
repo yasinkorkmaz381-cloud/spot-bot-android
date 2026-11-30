@@ -1,0 +1,766 @@
+{
+ "format": "short",
+ "audio": "001/voice-norm.m4a",
+ "badge": "ÖLÇÜM",
+ "title": "1 milyon sayıda arama: liste mi, set mi? (Ölçtük)",
+ "durationSec": 47.67,
+ "words": [
+  {
+   "text": "Bir",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "text": "milyon",
+   "start": 0.22,
+   "end": 0.56
+  },
+  {
+   "text": "sayının",
+   "start": 0.56,
+   "end": 0.88
+  },
+  {
+   "text": "içinde",
+   "start": 0.88,
+   "end": 1.36
+  },
+  {
+   "text": "tek",
+   "start": 1.36,
+   "end": 1.72
+  },
+  {
+   "text": "bir",
+   "start": 1.72,
+   "end": 1.94
+  },
+  {
+   "text": "sayıyı",
+   "start": 1.94,
+   "end": 2.22
+  },
+  {
+   "text": "aramak",
+   "start": 2.22,
+   "end": 2.56
+  },
+  {
+   "text": "ne",
+   "start": 2.56,
+   "end": 2.7
+  },
+  {
+   "text": "kadar",
+   "start": 2.7,
+   "end": 2.94
+  },
+  {
+   "text": "sürer?",
+   "start": 2.94,
+   "end": 3.32
+  },
+  {
+   "text": "Liste",
+   "start": 3.76,
+   "end": 4.02
+  },
+  {
+   "text": "mi",
+   "start": 4.02,
+   "end": 4.16
+  },
+  {
+   "text": "daha",
+   "start": 4.16,
+   "end": 4.34
+  },
+  {
+   "text": "hızlı,",
+   "start": 4.34,
+   "end": 4.76
+  },
+  {
+   "text": "küme",
+   "start": 5.04,
+   "end": 5.24
+  },
+  {
+   "text": "mi?",
+   "start": 5.24,
+   "end": 5.34
+  },
+  {
+   "text": "Bunu",
+   "start": 5.74,
+   "end": 5.98
+  },
+  {
+   "text": "bu",
+   "start": 5.98,
+   "end": 6.22
+  },
+  {
+   "text": "bilgisayarda",
+   "start": 6.22,
+   "end": 6.76
+  },
+  {
+   "text": "ölçtük.",
+   "start": 6.76,
+   "end": 7.26
+  },
+  {
+   "text": "Python,",
+   "start": 7.64,
+   "end": 7.94
+  },
+  {
+   "text": "bir",
+   "start": 8.36,
+   "end": 8.58
+  },
+  {
+   "text": "milyon",
+   "start": 8.58,
+   "end": 8.9
+  },
+  {
+   "text": "tam",
+   "start": 8.9,
+   "end": 9.08
+  },
+  {
+   "text": "sayı",
+   "start": 9.08,
+   "end": 9.52
+  },
+  {
+   "text": "ve",
+   "start": 9.52,
+   "end": 9.7
+  },
+  {
+   "text": "aranan",
+   "start": 9.7,
+   "end": 10.06
+  },
+  {
+   "text": "sayı",
+   "start": 10.06,
+   "end": 10.42
+  },
+  {
+   "text": "listede",
+   "start": 10.42,
+   "end": 10.76
+  },
+  {
+   "text": "yok.",
+   "start": 10.76,
+   "end": 11.0
+  },
+  {
+   "text": "Yani",
+   "start": 11.24,
+   "end": 11.5
+  },
+  {
+   "text": "en",
+   "start": 11.5,
+   "end": 11.84
+  },
+  {
+   "text": "kötü",
+   "start": 11.84,
+   "end": 12.02
+  },
+  {
+   "text": "durum.",
+   "start": 12.02,
+   "end": 12.28
+  },
+  {
+   "text": "Liste",
+   "start": 12.7,
+   "end": 12.9
+  },
+  {
+   "text": "sayıları",
+   "start": 12.9,
+   "end": 13.38
+  },
+  {
+   "text": "tek",
+   "start": 13.38,
+   "end": 13.66
+  },
+  {
+   "text": "tek",
+   "start": 13.66,
+   "end": 13.84
+  },
+  {
+   "text": "kontrol",
+   "start": 13.84,
+   "end": 14.26
+  },
+  {
+   "text": "ediyor.",
+   "start": 14.26,
+   "end": 14.46
+  },
+  {
+   "text": "Sonuç:",
+   "start": 14.92,
+   "end": 15.34
+  },
+  {
+   "text": "yaklaşık",
+   "start": 15.62,
+   "end": 16.06
+  },
+  {
+   "text": "dokuz",
+   "start": 16.06,
+   "end": 16.3
+  },
+  {
+   "text": "milisaniye.",
+   "start": 16.3,
+   "end": 17.1
+  },
+  {
+   "text": "Küme,",
+   "start": 17.4,
+   "end": 17.7
+  },
+  {
+   "text": "yani",
+   "start": 18.08,
+   "end": 18.16
+  },
+  {
+   "text": "set,",
+   "start": 18.16,
+   "end": 18.54
+  },
+  {
+   "text": "sayının",
+   "start": 18.82,
+   "end": 19.18
+  },
+  {
+   "text": "yerini",
+   "start": 19.18,
+   "end": 19.54
+  },
+  {
+   "text": "doğrudan",
+   "start": 19.54,
+   "end": 20.02
+  },
+  {
+   "text": "hesaplıyor.",
+   "start": 20.02,
+   "end": 20.48
+  },
+  {
+   "text": "Sonuç:",
+   "start": 20.8,
+   "end": 21.26
+  },
+  {
+   "text": "yaklaşık",
+   "start": 21.54,
+   "end": 22.02
+  },
+  {
+   "text": "yirmi",
+   "start": 22.02,
+   "end": 22.32
+  },
+  {
+   "text": "nanosaniye.",
+   "start": 22.32,
+   "end": 23.1
+  },
+  {
+   "text": "Listeden",
+   "start": 23.36,
+   "end": 23.78
+  },
+  {
+   "text": "neredeyse",
+   "start": 23.78,
+   "end": 24.44
+  },
+  {
+   "text": "beş",
+   "start": 24.44,
+   "end": 24.63
+  },
+  {
+   "text": "yüz",
+   "start": 24.63,
+   "end": 24.82
+  },
+  {
+   "text": "bin",
+   "start": 24.82,
+   "end": 25.14
+  },
+  {
+   "text": "kat",
+   "start": 25.14,
+   "end": 25.32
+  },
+  {
+   "text": "hızlı.",
+   "start": 25.32,
+   "end": 25.74
+  },
+  {
+   "text": "Ama",
+   "start": 25.94,
+   "end": 26.28
+  },
+  {
+   "text": "bir",
+   "start": 26.28,
+   "end": 26.56
+  },
+  {
+   "text": "bedeli",
+   "start": 26.56,
+   "end": 26.86
+  },
+  {
+   "text": "var.",
+   "start": 26.86,
+   "end": 27.04
+  },
+  {
+   "text": "Kümeyi",
+   "start": 27.48,
+   "end": 27.84
+  },
+  {
+   "text": "kurmak",
+   "start": 27.84,
+   "end": 28.14
+  },
+  {
+   "text": "otuz",
+   "start": 28.14,
+   "end": 28.33
+  },
+  {
+   "text": "altı",
+   "start": 28.33,
+   "end": 28.52
+  },
+  {
+   "text": "milisaniye",
+   "start": 28.52,
+   "end": 29.4
+  },
+  {
+   "text": "sürdü",
+   "start": 29.4,
+   "end": 29.8
+  },
+  {
+   "text": "ve",
+   "start": 29.8,
+   "end": 30.08
+  },
+  {
+   "text": "küme,",
+   "start": 30.08,
+   "end": 30.42
+  },
+  {
+   "text": "listenin",
+   "start": 30.6,
+   "end": 31.04
+  },
+  {
+   "text": "dört",
+   "start": 31.04,
+   "end": 31.34
+  },
+  {
+   "text": "katı",
+   "start": 31.34,
+   "end": 31.64
+  },
+  {
+   "text": "yer",
+   "start": 31.64,
+   "end": 31.76
+  },
+  {
+   "text": "kapladı.",
+   "start": 31.76,
+   "end": 32.24
+  },
+  {
+   "text": "Yani",
+   "start": 32.5,
+   "end": 32.74
+  },
+  {
+   "text": "tek",
+   "start": 32.74,
+   "end": 33.06
+  },
+  {
+   "text": "bir",
+   "start": 33.06,
+   "end": 33.24
+  },
+  {
+   "text": "arama",
+   "start": 33.24,
+   "end": 33.48
+  },
+  {
+   "text": "yapacaksan",
+   "start": 33.48,
+   "end": 34.1
+  },
+  {
+   "text": "liste",
+   "start": 34.1,
+   "end": 34.54
+  },
+  {
+   "text": "daha",
+   "start": 34.54,
+   "end": 34.72
+  },
+  {
+   "text": "hızlı.",
+   "start": 34.72,
+   "end": 35.14
+  },
+  {
+   "text": "Dört",
+   "start": 35.36,
+   "end": 35.62
+  },
+  {
+   "text": "aramadan",
+   "start": 35.62,
+   "end": 36.08
+  },
+  {
+   "text": "sonra",
+   "start": 36.08,
+   "end": 36.4
+  },
+  {
+   "text": "küme",
+   "start": 36.4,
+   "end": 36.86
+  },
+  {
+   "text": "öne",
+   "start": 36.86,
+   "end": 37.04
+  },
+  {
+   "text": "geçiyor.",
+   "start": 37.04,
+   "end": 37.42
+  },
+  {
+   "text": "Bin",
+   "start": 37.72,
+   "end": 37.96
+  },
+  {
+   "text": "aramada",
+   "start": 37.96,
+   "end": 38.36
+  },
+  {
+   "text": "fark:",
+   "start": 38.36,
+   "end": 38.58
+  },
+  {
+   "text": "dokuz",
+   "start": 38.9,
+   "end": 39.12
+  },
+  {
+   "text": "saniyeye",
+   "start": 39.12,
+   "end": 39.74
+  },
+  {
+   "text": "karşı",
+   "start": 39.74,
+   "end": 40.04
+  },
+  {
+   "text": "saniyenin",
+   "start": 40.04,
+   "end": 40.9
+  },
+  {
+   "text": "yüzde",
+   "start": 40.9,
+   "end": 41.255
+  },
+  {
+   "text": "dördü.",
+   "start": 41.255,
+   "end": 41.68
+  },
+  {
+   "text": "Peki",
+   "start": 41.96,
+   "end": 42.16
+  },
+  {
+   "text": "çalışır",
+   "start": 42.32,
+   "end": 42.74
+  },
+  {
+   "text": "mı?",
+   "start": 42.74,
+   "end": 42.88
+  },
+  {
+   "text": "Çok",
+   "start": 43.16,
+   "end": 43.32
+  },
+  {
+   "text": "arama",
+   "start": 43.32,
+   "end": 43.64
+  },
+  {
+   "text": "yapıyorsan,",
+   "start": 43.64,
+   "end": 44.24
+  },
+  {
+   "text": "kesinlikle.",
+   "start": 44.24,
+   "end": 45.08
+  },
+  {
+   "text": "Sıradaki",
+   "start": 45.3,
+   "end": 45.72
+  },
+  {
+   "text": "testi",
+   "start": 45.72,
+   "end": 46.14
+  },
+  {
+   "text": "yorumlara",
+   "start": 46.14,
+   "end": 46.56
+  },
+  {
+   "text": "yaz.",
+   "start": 46.56,
+   "end": 46.76
+  }
+ ],
+ "scenes": [
+  {
+   "id": "kanca",
+   "type": "hook",
+   "start": 0.0,
+   "end": 5.59,
+   "props": {
+    "question": "1.000.000 sayının içinde tek bir sayıyı aramak ne kadar sürer?",
+    "sub": "Liste mi, küme (set) mi?"
+   }
+  },
+  {
+   "id": "yontem",
+   "type": "method",
+   "start": 5.59,
+   "end": 12.55,
+   "props": {
+    "title": "Test",
+    "items": [
+     "Python 3.13",
+     "1.000.000 tam sayı",
+     "Aranan sayı yok → en kötü durum",
+     "7 tekrar, medyan süre"
+    ]
+   }
+  },
+  {
+   "id": "kod-liste",
+   "type": "closeup",
+   "start": 12.55,
+   "end": 14.77,
+   "props": {
+    "lines": [
+     "L = list(range(1_000_000))",
+     "S = set(L)",
+     "",
+     "-1 in L   # tek tek tarar",
+     "-1 in S   # yeri hesaplar"
+    ],
+    "highlight": [
+     3
+    ],
+    "caption": "Liste: 1.000.000 kontrol"
+   }
+  },
+  {
+   "id": "olcum-1",
+   "type": "comparison",
+   "start": 14.77,
+   "end": 17.25,
+   "props": {
+    "left": {
+     "label": "Liste",
+     "value": "9,2 ms",
+     "note": "aranan sayı yok",
+     "color": "#FF6B4A"
+    },
+    "right": {
+     "label": "Küme (set)",
+     "value": "19 ns",
+     "note": "",
+     "color": "#3DDC97"
+    },
+    "revealRightAt": 999
+   }
+  },
+  {
+   "id": "kod-kume",
+   "type": "closeup",
+   "start": 17.25,
+   "end": 20.65,
+   "props": {
+    "lines": [
+     "L = list(range(1_000_000))",
+     "S = set(L)",
+     "",
+     "-1 in L   # tek tek tarar",
+     "-1 in S   # yeri hesaplar"
+    ],
+    "highlight": [
+     4
+    ],
+    "caption": "Küme: hash ile doğrudan konum"
+   }
+  },
+  {
+   "id": "olcum-2",
+   "type": "comparison",
+   "start": 20.65,
+   "end": 25.79,
+   "props": {
+    "left": {
+     "label": "Liste",
+     "value": "9,2 ms",
+     "note": "aranan sayı yok",
+     "color": "#FF6B4A"
+    },
+    "right": {
+     "label": "Küme (set)",
+     "value": "19 ns",
+     "note": "≈ 485.000 kat hızlı",
+     "color": "#3DDC97"
+    },
+    "revealRightAt": 1.37
+   }
+  },
+  {
+   "id": "bedel",
+   "type": "chart",
+   "start": 25.79,
+   "end": 32.35,
+   "props": {
+    "title": "Bedeli: kurmak 36 ms, 4× bellek",
+    "bars": [
+     {
+      "label": "Liste kabı",
+      "value": 8.0,
+      "display": "8 MB",
+      "color": "#FF6B4A"
+     },
+     {
+      "label": "Küme kabı",
+      "value": 33.6,
+      "display": "33,6 MB",
+      "color": "#3DDC97"
+     }
+    ],
+    "footnote": "Kap boyutu (sys.getsizeof); sayı nesneleri hariç"
+   }
+  },
+  {
+   "id": "basabas",
+   "type": "chart",
+   "start": 32.35,
+   "end": 41.81,
+   "props": {
+    "title": "Toplam süre (küme kurulumu dahil)",
+    "log": true,
+    "bars": [
+     {
+      "label": "1 arama · liste",
+      "value": 0.0092,
+      "display": "9,2 ms",
+      "color": "#FF6B4A"
+     },
+     {
+      "label": "1 arama · küme",
+      "value": 0.0364,
+      "display": "36 ms",
+      "color": "#3DDC97"
+     },
+     {
+      "label": "1000 arama · liste",
+      "value": 9.18,
+      "display": "9,2 s",
+      "color": "#FF6B4A"
+     },
+     {
+      "label": "1000 arama · küme",
+      "value": 0.0364,
+      "display": "0,036 s",
+      "color": "#3DDC97"
+     }
+    ],
+    "footnote": "Logaritmik ölçek · başa baş ≈ 4 arama"
+   }
+  },
+  {
+   "id": "sonuc",
+   "type": "result",
+   "start": 41.81,
+   "end": 47.67,
+   "props": {
+    "verdict": "Çok arama yapıyorsan: EVET",
+    "conditions": [
+     "Tek arama → liste daha hızlı",
+     "4+ arama → küme öne geçer"
+    ],
+    "limits": [
+     "Python 3.13",
+     "tam sayılar",
+     "bu bilgisayar",
+     "küme 4× bellek"
+    ]
+   }
+  }
+ ]
+}
